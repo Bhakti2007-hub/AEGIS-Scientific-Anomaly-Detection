@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# AEGIS Runtime Storage (uploaded user datasets & ephemeral analysis cache)
+backend/storage/uploads/*
+!backend/storage/uploads/.gitkeep
+backend/storage/results/*
+!backend/storage/results/.gitkeep
+backend/storage/reports/*
+!backend/storage/reports/.gitkeep
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
